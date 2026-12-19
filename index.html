@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clean Slate Café · Malleshwaram, Bengaluru</title>
+    <meta
+      name="description"
+      content="A small, cosy café on 14th Cross Road, Malleshwaram, Bengaluru. Board games, books, burgers, pasta, and crispy Maggi pakoras. Open 11 AM – 9 PM, about ₹850 for two."
+    />
+    <meta property="og:title" content="Clean Slate Café · Malleshwaram, Bengaluru" />
+    <meta
+      property="og:description"
+      content="Board games, books, burgers, pasta, and Maggi pakoras on 14th Cross Road, Malleshwaram. Open daily 11 AM – 9 PM."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#F5EFE4" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect x='3' y='6' width='30' height='24' rx='4' fill='%23241c16'/%3E%3Cpath d='M15 14c-3.2 0-5 2-5 4.2s1.8 4.2 5 4.2' stroke='%23f5efe4' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3Cpath d='M25.5 14.8c-1.8-.9-4.5-.6-4.5 1.3 0 2 5 1.7 5 4 0 2-2.8 2.4-5.2 1.4' stroke='%23d9a074' stroke-width='2.3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Top Navigation Bar (3-zone contract: Wordmark — Nav Links — Primary CTA) -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup" aria-label="Clean Slate Café home">
+          <svg class="brand-mark" viewBox="0 0 36 36" width="42" height="42" fill="none" aria-hidden="true">
+            <circle cx="18" cy="3.8" r="1.7" fill="#9a4e2a" />
+            <path d="M11.5 9.5L18 4.5L24.5 9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            <rect x="3" y="9.5" width="30" height="22" rx="3.2" fill="#241c16" />
+            <rect x="5.6" y="12.1" width="24.8" height="16.8" rx="1.6" stroke="#f5efe4" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="2 2" />
+            <path d="M15.8 16.5C12.9 16.5 11.2 18.2 11.2 20.5C11.2 22.8 12.9 24.5 15.8 24.5" stroke="#f5efe4" stroke-width="2" stroke-linecap="round" />
+            <path d="M24.8 17.1C23.3 16.3 20.8 16.5 20.8 18.2C20.8 20.1 25.2 19.8 25.2 22C25.2 23.8 22.8 24.6 20.4 23.7" stroke="#d9a074" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-wordmark">Clean Slate <em>Café</em></span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#menu" class="nav-link">Menu</a>
+          <a href="#why-visit" class="nav-link">Why Visit</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#reviews" class="nav-link">Reviews</a>
+          <a href="#find-us" class="nav-link">Find Us</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="https://wa.me/916361922379?text=Hi%2C%20I%27d%20like%20to%20book%20a%20table"
+            class="btn btn-primary btn-sm header-cta"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-whatsapp-link
+          >Book a Table</a>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span class="menu-toggle-bar" aria-hidden="true"></span>
+            <span class="menu-toggle-bar" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation" hidden>
+        <div class="container mobile-drawer-inner">
+          <a href="#menu" class="mobile-nav-link">Menu</a>
+          <a href="#why-visit" class="mobile-nav-link">Why Visit</a>
+          <a href="#gallery" class="mobile-nav-link">Gallery</a>
+          <a href="#reviews" class="mobile-nav-link">Reviews</a>
+          <a href="#find-us" class="mobile-nav-link">Find Us</a>
+          <a
+            href="https://wa.me/916361922379?text=Hi%2C%20I%27d%20like%20to%20book%20a%20table"
+            class="btn btn-primary mobile-drawer-cta"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-whatsapp-link
+          >Book a Table on WhatsApp</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Hero Section — Full-Bleed Entrance Cover with Large Emblem & Café Name -->
+      <section class="hero-cover" aria-labelledby="hero-heading">
+        <img
+          id="hero-photo"
+          src="/src/assets/images/hero_cafe_interior_1797653644203.jpg"
+          alt="Warm interior of Clean Slate Café with dark teak tables, bookshelves, and board games"
+          class="hero-cover-bg"
+          referrerpolicy="no-referrer"
+          loading="eager"
+          decoding="async"
+        />
+        <div class="hero-cover-scrim" aria-hidden="true"></div>
+
+        <div class="container hero-cover-content">
+          <div class="hero-emblem-wrap">
+            <svg class="hero-emblem" viewBox="0 0 36 36" width="76" height="76" fill="none" aria-hidden="true">
+              <circle cx="18" cy="3.8" r="1.7" fill="#d9a074" />
+              <path d="M11.5 9.5L18 4.5L24.5 9.5" stroke="#f5efe4" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="3" y="9.5" width="30" height="22" rx="3.2" fill="#211913" fill-opacity="0.92" stroke="#f5efe4" stroke-opacity="0.82" stroke-width="1.2" />
+              <rect x="5.8" y="12.3" width="24.4" height="16.4" rx="1.5" stroke="#f5efe4" stroke-opacity="0.32" stroke-width="0.9" stroke-dasharray="2 2" />
+              <path d="M15.8 16.5C12.9 16.5 11.2 18.2 11.2 20.5C11.2 22.8 12.9 24.5 15.8 24.5" stroke="#f5efe4" stroke-width="2" stroke-linecap="round" />
+              <path d="M24.8 17.1C23.3 16.3 20.8 16.5 20.8 18.2C20.8 20.1 25.2 19.8 25.2 22C25.2 23.8 22.8 24.6 20.4 23.7" stroke="#d9a074" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <h1 id="hero-heading" class="hero-cover-title">Clean Slate <em>Café</em></h1>
+          </div>
+
+          <p class="hero-cover-sub">
+            14th Cross Road, Malleshwaram West, Bengaluru <span aria-hidden="true">·</span>
+            Board games, books, burgers, pasta &amp; Maggi pakoras
+          </p>
+
+          <div class="hero-cover-actions">
+            <a
+              href="https://wa.me/916361922379?text=Hi%2C%20I%27d%20like%20to%20book%20a%20table"
+              class="btn hero-cover-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-whatsapp-link
+            >Book a Table</a>
+            <a href="#menu" class="hero-cover-link">See the menu</a>
+          </div>
+        </div>
+
+        <div class="container hero-cover-footer">
+          <div class="hero-cover-meta">
+            <span class="tabular" id="hero-open-label">Daily 11 AM – 9 PM</span>
+            <span aria-hidden="true">·</span>
+            <span class="tabular">About ₹850 for two</span>
+            <span aria-hidden="true">·</span>
+            <span>100% Vegetarian</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section class="section section-alt" id="menu" aria-labelledby="menu-heading">
+        <div class="container">
+          <div class="section-header menu-header">
+            <div>
+              <h2 id="menu-heading" class="section-title">From the kitchen</h2>
+              <p class="section-subtitle">
+                Comfort food cooked fresh to order — easy to share across a board game table.
+              </p>
+            </div>
+            <p class="menu-estimate tabular">Avg. ₹850 for two</p>
+          </div>
+
+          <!-- Category Filter Tabs (rendered & wired dynamically in script.js) -->
+          <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Menu categories"></div>
+
+          <!-- Menu Grid (rendered dynamically from MENU_ITEMS in script.js) -->
+          <div class="menu-grid" id="menu-list" role="tabpanel" aria-live="polite"></div>
+
+          <p class="menu-note">
+            Approximate prices in Indian Rupees (<span class="tabular">₹</span>) sourced from
+            Clean Slate Café listings on Swiggy, magicpin &amp; Justdial — exact dine-in prices may
+            vary slightly and can be edited anytime in <code>script.js</code>. Taxes as applicable.
+          </p>
+        </div>
+      </section>
+
+      <!-- Why Visit Section -->
+      <section class="section" id="why-visit" aria-labelledby="why-heading">
+        <div class="container why-layout">
+          <div class="why-copy">
+            <h2 id="why-heading" class="section-title">Why people linger here</h2>
+            <p class="section-subtitle">
+              No rushing you out for the next table. Just warm lighting, good company, and something
+              to read or play while the food arrives.
+            </p>
+
+            <ol class="reason-list">
+              <li class="reason-item">
+                <span class="reason-num tabular" aria-hidden="true">01</span>
+                <div>
+                  <h3>Board games for every group</h3>
+                  <p>
+                    From quick rounds of Uno and Jenga to long evenings of Catan, Scrabble, and
+                    chess — borrow any box off the shelf for free with your order.
+                  </p>
+                </div>
+              </li>
+              <li class="reason-item">
+                <span class="reason-num tabular" aria-hidden="true">02</span>
+                <div>
+                  <h3>A quiet shelf of books</h3>
+                  <p>
+                    Dog-eared paperbacks, classic fiction, short stories, and graphic novels lined
+                    right by the window seats. Come solo with a cup of coffee and lose an afternoon.
+                  </p>
+                </div>
+              </li>
+              <li class="reason-item">
+                <span class="reason-num tabular" aria-hidden="true">03</span>
+                <div>
+                  <h3>Cosy, unhurried vibe</h3>
+                  <p>
+                    Dark teak tables, brass pendant lamps, indoor greenery, and a soundtrack kept
+                    low enough for real conversations on quiet 14th Cross evenings.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="why-media-stack">
+            <figure class="why-figure">
+              <img
+                src="/src/assets/images/vibe_board_games_1797653643662.jpg"
+                alt="Guests enjoying a wooden board game with iced coffees on a teak café table"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+              />
+              <figcaption>Tabletop favourites ready to borrow every afternoon.</figcaption>
+            </figure>
+            <figure class="why-figure why-figure-offset">
+              <img
+                src="/src/assets/images/vibe_book_nook_1797653646224.jpg"
+                alt="Cosy reading corner with paperback shelves, cushioned armchair, and a steaming coffee mug"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+              />
+              <figcaption>Corner armchair beside the paperback shelf.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Photo Gallery Section -->
+      <section class="section section-alt" id="gallery" aria-labelledby="gallery-heading">
+        <div class="container">
+          <div class="section-header gallery-header">
+            <div>
+              <h2 id="gallery-heading" class="section-title">Inside Clean Slate</h2>
+              <p class="section-subtitle">
+                Warm corners, board game tables, and comfort plates. Tap any photo to view closer.
+              </p>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Clean+Slate+Caf%C3%A9%2C+14th+Cross+Road%2C+Malleshwaram%2C+Bengaluru"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-action-link"
+            >See more photos on Google Maps</a>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </section>
+
+      <!-- Guest Feedback Link Section -->
+      <section class="section" id="reviews" aria-labelledby="reviews-heading">
+        <div class="container reviews-cta-band">
+          <div>
+            <h2 id="reviews-heading" class="section-title">Guest reviews on Google</h2>
+            <p class="section-subtitle">
+              Read real diner feedback, ratings, and photos shared by regulars on Google Maps.
+            </p>
+          </div>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Clean+Slate+Caf%C3%A9%2C+14th+Cross+Road%2C+Malleshwaram%2C+Bengaluru"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >Read Reviews on Google Maps</a>
+        </div>
+      </section>
+
+      <!-- Find Us / Google Maps & Opening Hours Section -->
+      <section class="section section-alt" id="find-us" aria-labelledby="find-heading">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="find-heading" class="section-title">Find us on 14th Cross</h2>
+            <p class="section-subtitle">
+              Tucked into the leafy lanes of Malleshwaram, Bengaluru. Drop by anytime between 11 AM
+              and 9 PM.
+            </p>
+          </div>
+
+          <div class="visit-grid">
+            <div class="map-panel">
+              <div class="map-frame">
+                <iframe
+                  title="Google Map showing Clean Slate Café, 14th Cross Road, Malleshwaram, Bengaluru"
+                  src="https://maps.google.com/maps?q=Clean+Slate+Caf%C3%A9%2C+14th+Cross+Road%2C+Malleshwaram%2C+Bengaluru&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                  width="100%"
+                  height="360"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="map-links">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Clean+Slate+Caf%C3%A9%2C+14th+Cross+Road%2C+Malleshwaram%2C+Bengaluru"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-action-link"
+                >Open in Google Maps</a>
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=Clean+Slate+Caf%C3%A9%2C+14th+Cross+Road%2C+Malleshwaram%2C+Bengaluru"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-action-link"
+                >Get Directions</a>
+              </div>
+            </div>
+
+            <div class="visit-details">
+              <div class="detail-group">
+                <h3>Address</h3>
+                <p>
+                  Clean Slate Café<br />
+                  Shop No. 2, 14th Cross Road, Malleshwaram West<br />
+                  Bengaluru, Karnataka 560003
+                </p>
+              </div>
+
+              <div class="detail-group">
+                <h3>Opening Hours</h3>
+                <p class="hours-row">
+                  <span>Monday – Sunday</span>
+                  <span class="tabular">11:00 AM – 9:00 PM</span>
+                </p>
+                <p class="hours-live" id="open-status"></p>
+              </div>
+
+              <div class="detail-group">
+                <h3>Average Spend</h3>
+                <p class="tabular">Around ₹850 for two</p>
+              </div>
+
+              <div class="detail-group">
+                <h3>Reserve or Ask a Question</h3>
+                <p class="tabular">+91 63619 22379</p>
+                <a
+                  href="https://wa.me/916361922379?text=Hi%2C%20I%27d%20like%20to%20book%20a%20table"
+                  class="btn btn-primary visit-cta"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-whatsapp-link
+                >Message on WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Quiet Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="#top" class="brand-lockup footer-lockup">
+            <svg class="brand-mark" viewBox="0 0 36 36" width="46" height="46" fill="none" aria-hidden="true">
+              <circle cx="18" cy="3.8" r="1.7" fill="#9a4e2a" />
+              <path d="M11.5 9.5L18 4.5L24.5 9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="3" y="9.5" width="30" height="22" rx="3.2" fill="#241c16" />
+              <rect x="5.6" y="12.1" width="24.8" height="16.8" rx="1.6" stroke="#f5efe4" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="2 2" />
+              <path d="M15.8 16.5C12.9 16.5 11.2 18.2 11.2 20.5C11.2 22.8 12.9 24.5 15.8 24.5" stroke="#f5efe4" stroke-width="2" stroke-linecap="round" />
+              <path d="M24.8 17.1C23.3 16.3 20.8 16.5 20.8 18.2C20.8 20.1 25.2 19.8 25.2 22C25.2 23.8 22.8 24.6 20.4 23.7" stroke="#d9a074" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span class="brand-wordmark">Clean Slate <em>Café</em></span>
+          </a>
+          <p class="footer-meta">
+            14th Cross Road, Malleshwaram, Bengaluru <span aria-hidden="true">·</span> Daily
+            <span class="tabular">11 AM – 9 PM</span>
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#menu">Menu</a>
+          <a href="#why-visit">Why Visit</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#find-us">Find Us</a>
+        </nav>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© <span id="current-year">2026</span> Clean Slate Café. All rights reserved.</p>
+        <p>14th Cross Road, Malleshwaram West · Bengaluru</p>
+      </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button -->
+    <a
+      href="https://wa.me/916361922379?text=Hi%2C%20I%27d%20like%20to%20book%20a%20table"
+      class="whatsapp-fab"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Book a table on WhatsApp at +91 6361922379"
+      data-whatsapp-link
+    >
+      <svg class="whatsapp-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2Zm5.78 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.15.27.1 1.68.79 1.97.94.29.14.48.21.55.33.07.12.07.69-.17 1.36Z"/>
+      </svg>
+      <span class="whatsapp-fab-label">Book Table</span>
+    </a>
+
+    <!-- Lightbox Modal for Photo Gallery -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview" hidden>
+      <button type="button" class="lightbox-btn lightbox-close" id="lightbox-close" aria-label="Close photo preview">
+        &times;
+      </button>
+      <button type="button" class="lightbox-btn lightbox-prev" id="lightbox-prev" aria-label="Previous photo">
+        &#8249;
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox-btn lightbox-next" id="lightbox-next" aria-label="Next photo">
+        &#8250;
+      </button>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>

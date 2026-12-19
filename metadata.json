@@ -1,0 +1,6 @@
+{
+  "name": "Clean Slate Café",
+  "description": "Mobile-first single-page website for Clean Slate Café on 14th Cross Road, Malleshwaram, Bengaluru — board games, books, burgers, pasta, and Maggi pakoras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
