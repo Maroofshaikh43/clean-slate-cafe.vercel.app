@@ -510,6 +510,23 @@ code {
   }
 }
 
+.sample-photos-caption {
+  margin: 0;
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
+.hero-sample-caption {
+  background: var(--surface);
+  padding: 8px 20px;
+  text-align: center;
+}
+
+.gallery-sample-caption {
+  margin-top: 6px;
+}
+
 /* ---------- Shared Section Styling ---------- */
 .section {
   padding-block: 60px;
